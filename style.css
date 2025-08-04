@@ -1,42 +1,29 @@
 
-
-
-
-/* #myhero{
-    background-color: #C1DEE8;
-}
-
-#myimg{
-    background-color: #FBD9B9;
-} */
-
-#mysection{
+#mysection {
     background: linear-gradient(to right, #C1DEE8, #FBD9B9);
 }
 
 .hero-content .form-control,
 .hero-content .btn {
-  border-radius: 50px !important;
+    border-radius: 50px !important;
 }
 
-#mybtn{
-    padding:10px 25px ;
+#mybtn {
+    padding: 10px 25px;
     border-radius: 20px;
     font-size: 16px;
     cursor: pointer;
 }
 
-  .navbar .nav-link {
+.navbar .nav-link {
     color: black !important;
-  }
-
-  
-.navbar-toggler {
-  border: none !important;
-  box-shadow: none !important;
 }
 
+.navbar-toggler {
+    border: none !important;
+    box-shadow: none !important;
+}
 .navbar-toggler:focus {
-  outline: none !important;
-  box-shadow: none !important;
+    outline: none !important;
+    box-shadow: none !important;
 }
